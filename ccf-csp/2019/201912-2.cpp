@@ -1,13 +1,16 @@
 // Historical coursework solution for CCF CSP 201912-2.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include<stdio.h>
+#include <array>
+#include <cstdio>
+#include <vector>
+
 int main(void)
 {
 	int score[5] = {0};
-	int n, xi, yi, flag1, flag2;
+	int n, flag1, flag2;
 	scanf("%d", &n);
-	int bin[n + 1][2] = {0};
+	std::vector<std::array<int, 2>> bin(n + 1, {0, 0});
 	for (int i = 0; i < n; i++)
 	{
 		scanf("%d%d", &bin[i][0], &bin[i][1]);

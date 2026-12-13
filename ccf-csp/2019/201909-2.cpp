@@ -1,7 +1,8 @@
 // Historical coursework solution for CCF CSP 201909-2.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include <stdio.h>
+#include <cstdio>
+#include <vector>
 struct tree
 {
 	int appleNum;
@@ -12,7 +13,7 @@ int main()
 {
 	int N;
 	scanf("%d", &N);
-	tree obj[N];
+	std::vector<tree> obj(N);
 	for (int i = 0; i < N; i++)
 		obj[i].appleNum = 0, obj[i].flag = false;
 
