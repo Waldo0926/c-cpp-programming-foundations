@@ -1,11 +1,12 @@
 // Historical coursework solution for CCF CSP 201903-1.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include <stdio.h>
+#include <cstdio>
+#include <vector>
 int main(){
 	int n,i;
 	scanf("%d",&n);
-	int num[n];
+	std::vector<int> num(n);
 	int max,min;
 	for(i=0;i<n;i++){
 		scanf("%d",&num[i]);

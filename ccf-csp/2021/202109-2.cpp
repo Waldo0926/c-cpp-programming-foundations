@@ -1,7 +1,9 @@
 // Historical coursework solution for CCF CSP 202109-2.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include <bits/stdc++.h>
+#include <algorithm>
+#include <cstdio>
+#include <cstring>
 
 using namespace std;
 

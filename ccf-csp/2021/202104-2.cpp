@@ -1,7 +1,8 @@
 // Historical coursework solution for CCF CSP 202104-2.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include<bits/stdc++.h>
+#include <algorithm>
+#include <cstdio>
 using namespace std;
 int a[601][601], b[601][601];
 int main()

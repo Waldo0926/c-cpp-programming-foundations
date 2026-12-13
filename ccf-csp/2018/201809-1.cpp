@@ -1,13 +1,14 @@
 // Historical coursework solution for CCF CSP 201809-1.
 // Encoding normalized to UTF-8 during repository cleanup; algorithmic logic preserved.
 
-#include <stdio.h>
+#include <cstdio>
+#include <vector>
 
 int main()
 {
 	int n, i, avg;
 	scanf("%d", &n);
-	int a[n];
+	std::vector<int> a(n);
 	for (i = 0; i < n; i++)
 	{
 		scanf("%d", &a[i]);
