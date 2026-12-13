@@ -2,6 +2,7 @@
 
 [![Type](https://img.shields.io/badge/Type-Coursework-2563eb?style=for-the-badge)](#)
 [![Tech](https://img.shields.io/badge/Tech-C_%2F_C%2B%2B-7c3aed?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 
 **English** · [中文](README.zh-CN.md)
@@ -90,3 +91,7 @@ For a detailed record of the cleanup, see [`docs/REFACTORING_NOTES.md`](docs/REF
 ## Portfolio note
 
 This repository is best read as a **programming-foundations and learning-history project**, not as a production system. Its main value is showing early C/C++ fundamentals, algorithmic practice, and the ability to revisit historical code critically and improve it.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).
