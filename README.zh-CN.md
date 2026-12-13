@@ -2,6 +2,7 @@
 
 [![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A-2563eb?style=for-the-badge)](#)
 [![技术](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF-C_%2F_C%2B%2B-7c3aed?style=for-the-badge)](#)
+[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 
 [English](README.md) · **中文**
@@ -78,3 +79,7 @@ cmake --build build -j
 ## 对作品集的定位
 
 这个仓库更适合展示**编程基础、早期学习轨迹和算法练习经历**，而不是作为生产级软件项目。它的价值在于：能够看到 C/C++ 基础、CCF CSP 训练，以及对旧代码重新审查、修正和优化的过程。
+
+## 许可证
+
+MIT License，详见 [`LICENSE`](LICENSE)。
